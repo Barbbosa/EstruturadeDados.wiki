@@ -1,0 +1,1 @@
+Welcome to the EstruturadeDados wiki!![](https://1drv.ms/i/c/a2b2f50737b09e67/EfBkVIp5CctKtaZXXJUv9kYBccN5FgYU3C8MOekBHYSj8A?e=kQvZq0)
